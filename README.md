@@ -69,7 +69,7 @@ For stronger isolation, use a container or a virtual machine as well.
 
 ## Status
 
-Version 0.2, an early version. I built it with help from Claude.
+Version 0.2, an early version. I built it with help from Claude. More of my work: [m4k0y.github.io](https://m4k0y.github.io)
 
 ## License
 
