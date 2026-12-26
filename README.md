@@ -1,5 +1,7 @@
 # Portero
 
+[![Tests](https://github.com/M4k0y/portero/actions/workflows/tests.yml/badge.svg)](https://github.com/M4k0y/portero/actions/workflows/tests.yml)
+
 A small guard between an AI agent and your computer. Before Claude Code uses a tool, Portero answers **allow**, **ask** or **deny**, and writes the decision to a log.
 
 "Portero" is Spanish for doorman.
